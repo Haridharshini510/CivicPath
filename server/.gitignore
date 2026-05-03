@@ -1,11 +1,24 @@
+# Environment
+.env*
+!.env.example
+
+# Secrets
+*.key
+*.pem
+*.p12
+.credentials/
+secrets/
+
+# Build & Dependencies
 node_modules/
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
 dist/
 build/
+
+# Logs
 logs/
 *.log
+npm-debug.log*
+
+# OS
 .DS_Store
+.env.production
