@@ -1,8 +1,11 @@
 import axios from "axios";
 
+const apiBaseFromEnv = import.meta.env.VITE_API_BASE_URL?.replace(/\/+$/, "") || "";
+const baseURL = apiBaseFromEnv ? `${apiBaseFromEnv}/api` : "/api";
+
 const api = axios.create({
-  baseURL: "/api",
-  timeout: 70000, // 70s to handle HF cold starts
+  baseURL,
+  timeout: 70000,
   headers: { "Content-Type": "application/json" },
 });
 
