@@ -1,0 +1,16 @@
+2026-05-03 12:59:24,458 DEBUG    root            Loaded Command Group: ['gcloud', 'auth']
+2026-05-03 12:59:24,491 DEBUG    root            Loaded Command Group: ['gcloud', 'auth', 'login']
+2026-05-03 12:59:24,499 DEBUG    root            Running [gcloud.auth.login] with arguments: [--no-launch-browser: "False"]
+2026-05-03 12:59:24,500 DEBUG    root            On GCE from disk cache: False
+2026-05-03 12:59:24,788 DEBUG    root            On GCE from memory cache: False
+2026-05-03 12:59:24,790 DEBUG    requests_oauthlib.oauth2_session Generated new state luyvuXSM8o377d5yeVvTSvSA7d6ylL.
+2026-05-03 12:59:24,791 INFO     ___FILE_ONLY___ Go to the following link in your browser, and complete the sign-in prompts:
+
+    https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=32555940559.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fsdk.cloud.google.com%2Fauthcode.html&scope=openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloud-platform+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fappengine.admin+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fsqlservice.login+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcompute+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Faccounts.reauth&state=luyvuXSM8o377d5yeVvTSvSA7d6ylL&prompt=consent&token_usage=remote&access_type=offline&code_challenge=vPIgMLwEna3n-nrG-76BIFbTBrMo0ETWoLGdXqzf7DI&code_challenge_method=S256
+
+
+2026-05-03 13:00:02,233 INFO     ___FILE_ONLY___ 
+
+Command killed by keyboard interrupt
+
+

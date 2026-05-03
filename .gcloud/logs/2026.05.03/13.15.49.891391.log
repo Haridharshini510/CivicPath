@@ -1,0 +1,239 @@
+2026-05-03 13:15:49,918 DEBUG    root            Loaded Command Group: ['gcloud', 'projects']
+2026-05-03 13:15:49,995 DEBUG    root            Loaded Command Group: ['gcloud', 'projects', 'add_iam_policy_binding']
+2026-05-03 13:15:50,011 DEBUG    root            Running [gcloud.projects.add-iam-policy-binding] with arguments: [--member: "serviceAccount:civicpath-run-sa@civic-path-495108.iam.gserviceaccount.com", --role: "roles/aiplatform.user", PROJECT_ID: "civic-path-495108"]
+2026-05-03 13:15:50,018 DEBUG    root            On GCE from disk cache: False
+2026-05-03 13:15:50,087 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:15:50,107 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): cloudresourcemanager.googleapis.com:443
+2026-05-03 13:15:51,882 DEBUG    urllib3.connectionpool https://cloudresourcemanager.googleapis.com:443 "POST /v1/projects/civic-path-495108:getIamPolicy?alt=json HTTP/1.1" 200 None
+2026-05-03 13:15:51,898 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:15:51,910 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): cloudresourcemanager.googleapis.com:443
+2026-05-03 13:15:53,056 DEBUG    urllib3.connectionpool https://cloudresourcemanager.googleapis.com:443 "POST /v1/projects/civic-path-495108:setIamPolicy?alt=json HTTP/1.1" 200 None
+2026-05-03 13:15:53,058 INFO     ___FILE_ONLY___ Updated IAM policy for project [civic-path-495108].
+
+2026-05-03 13:15:53,058 DEBUG    root            Chosen display Format:default
+2026-05-03 13:15:53,060 INFO     root            Display format: "default"
+2026-05-03 13:15:53,181 INFO     ___FILE_ONLY___ bindings
+2026-05-03 13:15:53,181 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,181 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,181 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,182 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,182 INFO     ___FILE_ONLY___ members
+2026-05-03 13:15:53,182 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,182 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,182 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,182 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,182 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,183 INFO     ___FILE_ONLY___ serviceAccount:civicpath-run-sa@civic-path-495108.iam.gserviceaccount.com
+2026-05-03 13:15:53,183 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,183 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,183 INFO     ___FILE_ONLY___ role
+2026-05-03 13:15:53,183 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,183 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,183 INFO     ___FILE_ONLY___ roles/aiplatform.user
+2026-05-03 13:15:53,183 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,184 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,184 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,184 INFO     ___FILE_ONLY___ members
+2026-05-03 13:15:53,184 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,184 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,184 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,184 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,184 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,185 INFO     ___FILE_ONLY___ serviceAccount:1045010054444@cloudbuild.gserviceaccount.com
+2026-05-03 13:15:53,185 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,185 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,185 INFO     ___FILE_ONLY___ role
+2026-05-03 13:15:53,185 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,185 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,185 INFO     ___FILE_ONLY___ roles/cloudbuild.builds.builder
+2026-05-03 13:15:53,185 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,186 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,186 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,186 INFO     ___FILE_ONLY___ members
+2026-05-03 13:15:53,186 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,186 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,186 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,186 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,186 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,187 INFO     ___FILE_ONLY___ serviceAccount:service-1045010054444@gcp-sa-cloudbuild.iam.gserviceaccount.com
+2026-05-03 13:15:53,187 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,187 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,187 INFO     ___FILE_ONLY___ role
+2026-05-03 13:15:53,188 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,188 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,188 INFO     ___FILE_ONLY___ roles/cloudbuild.serviceAgent
+2026-05-03 13:15:53,188 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,189 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,189 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,189 INFO     ___FILE_ONLY___ members
+2026-05-03 13:15:53,189 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,189 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,189 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,189 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,190 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,190 INFO     ___FILE_ONLY___ serviceAccount:1045010054444@cloudservices.gserviceaccount.com
+2026-05-03 13:15:53,190 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,190 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,191 INFO     ___FILE_ONLY___ role
+2026-05-03 13:15:53,191 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,191 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,191 INFO     ___FILE_ONLY___ roles/compute.instanceGroupManagerServiceAgent
+2026-05-03 13:15:53,191 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,191 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,191 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,192 INFO     ___FILE_ONLY___ members
+2026-05-03 13:15:53,192 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,192 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,192 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,192 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,193 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,193 INFO     ___FILE_ONLY___ serviceAccount:service-1045010054444@compute-system.iam.gserviceaccount.com
+2026-05-03 13:15:53,193 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,193 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,194 INFO     ___FILE_ONLY___ role
+2026-05-03 13:15:53,194 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,194 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,196 INFO     ___FILE_ONLY___ roles/compute.serviceAgent
+2026-05-03 13:15:53,196 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,196 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,197 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,197 INFO     ___FILE_ONLY___ members
+2026-05-03 13:15:53,197 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,197 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,199 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,199 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,199 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,200 INFO     ___FILE_ONLY___ serviceAccount:service-1045010054444@containerregistry.iam.gserviceaccount.com
+2026-05-03 13:15:53,200 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,200 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,201 INFO     ___FILE_ONLY___ role
+2026-05-03 13:15:53,201 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,201 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,201 INFO     ___FILE_ONLY___ roles/containerregistry.ServiceAgent
+2026-05-03 13:15:53,201 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,202 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,202 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,202 INFO     ___FILE_ONLY___ members
+2026-05-03 13:15:53,202 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,202 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,203 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,203 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,203 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,203 INFO     ___FILE_ONLY___ serviceAccount:1045010054444-compute@developer.gserviceaccount.com
+2026-05-03 13:15:53,203 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,203 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,204 INFO     ___FILE_ONLY___ role
+2026-05-03 13:15:53,204 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,204 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,204 INFO     ___FILE_ONLY___ roles/editor
+2026-05-03 13:15:53,205 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,205 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,205 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,205 INFO     ___FILE_ONLY___ members
+2026-05-03 13:15:53,205 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,205 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,206 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,206 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,206 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,206 INFO     ___FILE_ONLY___ serviceAccount:service-1045010054444@gcp-sa-notebooks.iam.gserviceaccount.com
+2026-05-03 13:15:53,206 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,206 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,206 INFO     ___FILE_ONLY___ role
+2026-05-03 13:15:53,207 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,207 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,207 INFO     ___FILE_ONLY___ roles/notebooks.serviceAgent
+2026-05-03 13:15:53,207 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,207 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,207 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,207 INFO     ___FILE_ONLY___ members
+2026-05-03 13:15:53,207 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,207 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,208 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,208 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,208 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,208 INFO     ___FILE_ONLY___ user:haridharshinijayaraj@gmail.com
+2026-05-03 13:15:53,208 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,208 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,208 INFO     ___FILE_ONLY___ role
+2026-05-03 13:15:53,208 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,208 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,209 INFO     ___FILE_ONLY___ roles/owner
+2026-05-03 13:15:53,209 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,209 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,209 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,209 INFO     ___FILE_ONLY___ members
+2026-05-03 13:15:53,209 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,209 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,210 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,210 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,210 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,210 INFO     ___FILE_ONLY___ serviceAccount:service-1045010054444@gcp-sa-pubsub.iam.gserviceaccount.com
+2026-05-03 13:15:53,210 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,211 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,211 INFO     ___FILE_ONLY___ role
+2026-05-03 13:15:53,211 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,211 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,211 INFO     ___FILE_ONLY___ roles/pubsub.serviceAgent
+2026-05-03 13:15:53,211 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,212 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,212 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,212 INFO     ___FILE_ONLY___ members
+2026-05-03 13:15:53,212 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,212 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,212 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,213 INFO     ___FILE_ONLY___ -
+2026-05-03 13:15:53,213 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,213 INFO     ___FILE_ONLY___ serviceAccount:service-1045010054444@serverless-robot-prod.iam.gserviceaccount.com
+2026-05-03 13:15:53,213 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,214 INFO     ___FILE_ONLY___   
+2026-05-03 13:15:53,214 INFO     ___FILE_ONLY___ role
+2026-05-03 13:15:53,215 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,215 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,215 INFO     ___FILE_ONLY___ roles/run.serviceAgent
+2026-05-03 13:15:53,215 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,215 INFO     ___FILE_ONLY___ etag
+2026-05-03 13:15:53,216 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,216 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,217 INFO     ___FILE_ONLY___ BwZQ5QDyhc0=
+2026-05-03 13:15:53,217 INFO     ___FILE_ONLY___ 
+
+2026-05-03 13:15:53,217 INFO     ___FILE_ONLY___ version
+2026-05-03 13:15:53,218 INFO     ___FILE_ONLY___ :
+2026-05-03 13:15:53,218 INFO     ___FILE_ONLY___  
+2026-05-03 13:15:53,218 INFO     ___FILE_ONLY___ 1
+2026-05-03 13:15:53,218 INFO     ___FILE_ONLY___ 
+

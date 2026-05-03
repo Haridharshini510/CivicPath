@@ -1,0 +1,11 @@
+2026-05-03 13:01:02,826 DEBUG    root            Loaded Command Group: ['gcloud', 'config']
+2026-05-03 13:01:03,007 DEBUG    root            Loaded Command Group: ['gcloud', 'config', 'set']
+2026-05-03 13:01:03,010 DEBUG    root            Running [gcloud.config.set] with arguments: [SECTION/PROPERTY: "project", VALUE: "civic-path-495108"]
+2026-05-03 13:01:03,030 DEBUG    root            On GCE from disk cache: False
+2026-05-03 13:01:03,110 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:01:03,148 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): cloudresourcemanager.googleapis.com:443
+2026-05-03 13:01:04,510 DEBUG    urllib3.connectionpool https://cloudresourcemanager.googleapis.com:443 "GET /v1/projects/civic-path-495108?alt=json HTTP/1.1" 200 None
+2026-05-03 13:01:04,514 INFO     ___FILE_ONLY___ Updated property [core/project].
+
+2026-05-03 13:01:04,518 DEBUG    root            Chosen display Format:default
+2026-05-03 13:01:04,519 INFO     root            Display format: "default"

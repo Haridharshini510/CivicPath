@@ -42,7 +42,7 @@ app.get("/api/health", (_req, res) => {
     status: "ok",
     timestamp: new Date().toISOString(),
     model: process.env.GEMINI_MODEL || "gemini-2.5-flash",
-    mongo: process.env.MONGO_URI,
+    mongo: "configured",
   });
 });
 

@@ -1,0 +1,79 @@
+2026-05-03 13:31:29,386 DEBUG    root            Loaded Command Group: ['gcloud', 'run']
+2026-05-03 13:31:30,041 DEBUG    root            Loaded Command Group: ['gcloud', 'run', 'deploy']
+2026-05-03 13:31:30,059 DEBUG    root            Running [gcloud.run.deploy] with arguments: [--region: "us-central1", --source: "server", SERVICE: "civicpath-api"]
+2026-05-03 13:31:30,213 DEBUG    root            Failed to check metadata server: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 13:31:30,213 DEBUG    root            On GCE from server: False
+2026-05-03 13:31:30,302 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:31:30,349 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): serviceusage.googleapis.com:443
+2026-05-03 13:31:32,162 DEBUG    urllib3.connectionpool https://serviceusage.googleapis.com:443 "GET /v1/projects/civic-path-495108/services/artifactregistry.googleapis.com?alt=json HTTP/1.1" 200 None
+2026-05-03 13:31:32,230 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:31:32,238 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:31:32,244 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): serviceusage.googleapis.com:443
+2026-05-03 13:31:33,843 DEBUG    urllib3.connectionpool https://serviceusage.googleapis.com:443 "GET /v1/projects/civic-path-495108/services/cloudbuild.googleapis.com?alt=json HTTP/1.1" 200 None
+2026-05-03 13:31:33,885 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:31:33,891 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:31:33,897 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): serviceusage.googleapis.com:443
+2026-05-03 13:31:35,477 DEBUG    urllib3.connectionpool https://serviceusage.googleapis.com:443 "GET /v1/projects/civic-path-495108/services/run.googleapis.com?alt=json HTTP/1.1" 200 None
+2026-05-03 13:31:35,546 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:31:35,554 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:31:35,565 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:31:35,573 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): us-central1-run.googleapis.com:443
+2026-05-03 13:31:37,135 DEBUG    urllib3.connectionpool https://us-central1-run.googleapis.com:443 "GET /apis/serving.knative.dev/v1/namespaces/civic-path-495108/services/civicpath-api?alt=json HTTP/1.1" 200 None
+2026-05-03 13:31:37,156 DEBUG    root            source_location: gs://run-sources-civic-path-495108-us-central1/services/civicpath-api/1777794567.679903-a5e7fd7724c549a993c483083841d067.zip#1777794687583808
+2026-05-03 13:31:37,157 DEBUG    root            Existing source_bucket: run-sources-civic-path-495108-us-central1
+2026-05-03 13:31:37,159 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:31:37,181 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): artifactregistry.googleapis.com:443
+2026-05-03 13:31:38,616 DEBUG    urllib3.connectionpool https://artifactregistry.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/repositories/cloud-run-source-deploy?alt=json HTTP/1.1" 200 None
+2026-05-03 13:31:38,630 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:31:38,690 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): cloudbuild.googleapis.com:443
+2026-05-03 13:31:40,094 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/defaultServiceAccount?alt=json HTTP/1.1" 200 None
+2026-05-03 13:31:40,100 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:31:40,119 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): iam.googleapis.com:443
+2026-05-03 13:31:41,792 DEBUG    urllib3.connectionpool https://iam.googleapis.com:443 "GET /v1/projects/-/serviceAccounts/1045010054444-compute@developer.gserviceaccount.com?alt=json HTTP/1.1" 200 None
+2026-05-03 13:31:41,795 INFO     ___FILE_ONLY___ Building using Buildpacks and deploying container to Cloud Run service [[1mcivicpath-api[m] in project [[1mcivic-path-495108[m] region [[1mus-central1[m]
+
+2026-05-03 13:31:41,810 INFO     ___FILE_ONLY___ Building and deploying...
+2026-05-03 13:31:43,489 DEBUG    urllib3.connectionpool https://us-central1-run.googleapis.com:443 "PUT /apis/serving.knative.dev/v1/namespaces/civic-path-495108/services/civicpath-api?alt=json&dryRun=all HTTP/1.1" 200 None
+2026-05-03 13:31:43,510 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:31:43,544 DEBUG    root            Creating bucket run-sources-civic-path-495108-us-central1 in region us-central1
+2026-05-03 13:31:43,548 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): storage.googleapis.com:443
+2026-05-03 13:31:45,332 DEBUG    urllib3.connectionpool https://storage.googleapis.com:443 "GET /storage/v1/b/run-sources-civic-path-495108-us-central1?alt=json HTTP/1.1" 200 1277
+2026-05-03 13:31:46,909 DEBUG    urllib3.connectionpool https://storage.googleapis.com:443 "GET /storage/v1/b?alt=json&maxResults=1000&prefix=run-sources-civic-path-495108-us-central1&project=civic-path-495108 HTTP/1.1" 200 1519
+2026-05-03 13:31:46,914 DEBUG    root            Uploading source to gs://run-sources-civic-path-495108-us-central1/services/civicpath-api/1777795306.914525-a86191fefa9a4f709423d9a6075361b1.zip
+2026-05-03 13:31:46,921 INFO     root            Not using ignore file.
+2026-05-03 13:32:01,526 INFO     root            Uploading [C:\Users\harid\AppData\Local\Temp\tmp_jf7hf46\file.zip] to [run-sources-civic-path-495108-us-central1/services/civicpath-api/1777795306.914525-a86191fefa9a4f709423d9a6075361b1.zip]
+2026-05-03 13:32:01,843 DEBUG    urllib3.connectionpool https://storage.googleapis.com:443 "POST /resumable/upload/storage/v1/b/run-sources-civic-path-495108-us-central1/o?alt=json&name=services%2Fcivicpath-api%2F1777795306.914525-a86191fefa9a4f709423d9a6075361b1.zip&uploadType=resumable HTTP/1.1" 200 0
+2026-05-03 13:32:06,907 DEBUG    urllib3.connectionpool https://storage.googleapis.com:443 "PUT /resumable/upload/storage/v1/b/run-sources-civic-path-495108-us-central1/o?alt=json&name=services%2Fcivicpath-api%2F1777795306.914525-a86191fefa9a4f709423d9a6075361b1.zip&uploadType=resumable&upload_id=AAVLpEi0wFloQpfEOkZUWp7l6KGz5-4tlXkdaJTNx9T_vjRy6ytz7xFAwPUvBJME5wMqSLhayDUu3QgnC8wmBUTfT1QGh4DzRx9SnIn6JLSwRA HTTP/1.1" 200 1191
+2026-05-03 13:32:06,955 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:32:06,979 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): us-central1-run.googleapis.com:443
+2026-05-03 13:32:09,124 DEBUG    urllib3.connectionpool https://us-central1-run.googleapis.com:443 "POST /v2/projects/civic-path-495108/locations/us-central1/builds:submit?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:09,258 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:32:09,302 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): cloudbuild.googleapis.com:443
+2026-05-03 13:32:10,759 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:13,226 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:15,687 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:18,235 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:20,665 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:22,967 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:25,400 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:27,691 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:29,989 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:32,261 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:34,733 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:36,995 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:39,328 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:41,686 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:44,006 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:46,294 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:48,651 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:55,388 DEBUG    urllib3.connectionpool https://cloudbuild.googleapis.com:443 "GET /v1/projects/civic-path-495108/locations/us-central1/operations/680ad77b-056d-44e1-9ba6-8bd3e1cc0b40?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:55,748 DEBUG    urllib3.connectionpool https://us-central1-run.googleapis.com:443 "GET /apis/serving.knative.dev/v1/namespaces/civic-path-495108/services/civicpath-api?alt=json HTTP/1.1" 200 None
+2026-05-03 13:32:57,150 DEBUG    urllib3.connectionpool https://us-central1-run.googleapis.com:443 "PUT /apis/serving.knative.dev/v1/namespaces/civic-path-495108/services/civicpath-api?alt=json HTTP/1.1" 200 None
+2026-05-03 13:33:06,272 DEBUG    urllib3.connectionpool https://us-central1-run.googleapis.com:443 "POST /v1/projects/civic-path-495108/locations/us-central1/operations/08c7f26c-73ca-4825-8702-3589e9349d07:wait?alt=json HTTP/1.1" 200 None
+2026-05-03 13:33:07,802 DEBUG    urllib3.connectionpool https://us-central1-run.googleapis.com:443 "POST /v1/projects/civic-path-495108/locations/us-central1/operations/08c7f26c-73ca-4825-8702-3589e9349d07:wait?alt=json HTTP/1.1" 200 None
+2026-05-03 13:33:09,437 DEBUG    urllib3.connectionpool https://us-central1-run.googleapis.com:443 "POST /v1/projects/civic-path-495108/locations/us-central1/operations/08c7f26c-73ca-4825-8702-3589e9349d07:wait?alt=json HTTP/1.1" 200 None
+2026-05-03 13:33:09,465 INFO     ___FILE_ONLY___ Service [[1mcivicpath-api[m] revision [[1mcivicpath-api-00002-lx2[m] has been deployed and is serving [1m100[m percent of traffic.
+Service URL: [1mhttps://civicpath-api-1045010054444.us-central1.run.app[m
+
+2026-05-03 13:33:09,466 DEBUG    root            Chosen display Format:none
+2026-05-03 13:33:09,467 INFO     root            Display format: "none"

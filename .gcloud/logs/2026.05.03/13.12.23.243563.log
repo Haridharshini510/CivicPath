@@ -1,0 +1,14 @@
+2026-05-03 13:12:23,247 DEBUG    root            Loaded Command Group: ['gcloud', 'services']
+2026-05-03 13:12:23,268 DEBUG    root            Loaded Command Group: ['gcloud', 'services', 'enable']
+2026-05-03 13:12:23,273 DEBUG    root            Running [gcloud.services.enable] with arguments: [SERVICE:4: "['run.googleapis.com', 'cloudbuild.googleapis.com', 'artifactregistry.googleapis.com', 'aiplatform.googleapis.com']"]
+2026-05-03 13:12:23,418 DEBUG    root            On GCE from disk cache: False
+2026-05-03 13:12:23,425 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:12:23,480 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): serviceusage.googleapis.com:443
+2026-05-03 13:12:25,374 DEBUG    urllib3.connectionpool https://serviceusage.googleapis.com:443 "POST /v1/projects/civic-path-495108/services:batchEnable?alt=json HTTP/1.1" 200 None
+2026-05-03 13:12:25,378 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:12:25,384 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): serviceusage.googleapis.com:443
+2026-05-03 13:12:27,006 DEBUG    urllib3.connectionpool https://serviceusage.googleapis.com:443 "GET /v1/operations/acat.p2-1045010054444-c2b05d3e-8c47-477b-8f6a-f69dcde0dbd2?alt=json HTTP/1.1" 200 None
+2026-05-03 13:12:27,053 INFO     ___FILE_ONLY___ Operation "operations/acat.p2-1045010054444-c2b05d3e-8c47-477b-8f6a-f69dcde0dbd2" finished successfully.
+
+2026-05-03 13:12:27,054 DEBUG    root            Chosen display Format:none
+2026-05-03 13:12:27,054 INFO     root            Display format: "none"

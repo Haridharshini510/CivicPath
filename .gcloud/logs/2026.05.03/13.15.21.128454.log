@@ -1,0 +1,12 @@
+2026-05-03 13:15:21,147 DEBUG    root            Loaded Command Group: ['gcloud', 'iam']
+2026-05-03 13:15:21,155 DEBUG    root            Loaded Command Group: ['gcloud', 'iam', 'service_accounts']
+2026-05-03 13:15:21,175 DEBUG    root            Loaded Command Group: ['gcloud', 'iam', 'service-accounts', 'create']
+2026-05-03 13:15:21,177 DEBUG    root            Running [gcloud.iam.service-accounts.create] with arguments: [--display-name: "CivicPath Cloud Run SA", NAME: "civicpath-run-sa"]
+2026-05-03 13:15:21,248 DEBUG    root            On GCE from disk cache: False
+2026-05-03 13:15:21,252 DEBUG    root            On GCE from memory cache: False
+2026-05-03 13:15:21,273 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): iam.googleapis.com:443
+2026-05-03 13:15:23,587 DEBUG    urllib3.connectionpool https://iam.googleapis.com:443 "POST /v1/projects/civic-path-495108/serviceAccounts?alt=json HTTP/1.1" 200 None
+2026-05-03 13:15:23,589 INFO     ___FILE_ONLY___ Created service account [civicpath-run-sa].
+
+2026-05-03 13:15:23,590 DEBUG    root            Chosen display Format:none
+2026-05-03 13:15:23,590 INFO     root            Display format: "none"
