@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply font-body bg-cream text-navy antialiased; }
+  h1,h2,h3,h4,h5 { @apply font-display; }
+  ::-webkit-scrollbar { @apply w-1.5; }
+  ::-webkit-scrollbar-track { @apply bg-cream-alt; }
+  ::-webkit-scrollbar-thumb { @apply bg-saffron rounded; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center gap-2 font-semibold text-sm px-[22px] py-[11px] rounded-lg border-none transition-all duration-200 whitespace-nowrap cursor-pointer; }
+  .btn-primary { @apply btn bg-navy text-white shadow-sm hover:bg-navy-mid hover:-translate-y-px hover:shadow-md; }
+  .btn-accent { @apply btn bg-saffron text-white shadow-[0_4px_16px_rgba(224,123,31,.3)] hover:bg-saffron-light hover:-translate-y-px; }
+  .btn-outline { @apply btn bg-transparent text-navy border border-navy/10 hover:border-navy hover:bg-navy/5; }
+  .btn-ghost { @apply btn bg-transparent text-navy/60 px-3.5 py-2 hover:bg-cream-alt hover:text-navy; }
+  .btn-sm { @apply text-xs px-3.5 py-1.5; }
+  .btn-lg { @apply text-base px-7 py-3.5; }
+  .card { @apply bg-white rounded-2xl border border-navy/10 shadow-sm overflow-hidden transition-shadow duration-200 hover:shadow-md; }
+  .badge { @apply inline-flex items-center gap-1 font-mono text-[0.7rem] font-medium tracking-wide uppercase px-2.5 py-0.5 rounded-full; }
+  .badge-verified { @apply badge bg-green-50 text-green-700 border border-green-200; }
+  .badge-pending { @apply badge bg-amber-50 text-amber-700 border border-amber-200; }
+  .badge-category { @apply badge bg-saffron-pale text-warning border border-saffron/30; }
+  .form-input { @apply font-body text-sm px-3.5 py-2.5 border border-navy/10 rounded-lg bg-cream text-navy w-full transition-colors focus:outline-none focus:border-saffron focus:bg-white focus:ring-2 focus:ring-saffron/10; }
+  .form-label { @apply text-sm font-semibold text-navy mb-1.5 block; }
+  .source-chip { @apply inline-flex items-center gap-1.5 text-xs font-medium text-navy-mid bg-blue-50 border border-blue-200 rounded-full px-3 py-1 no-underline transition-all hover:bg-navy-mid hover:text-white; }
+  .section-eyebrow { @apply font-mono text-[0.72rem] font-medium tracking-[0.14em] uppercase text-saffron flex items-center gap-2 before:content-[''] before:inline-block before:w-5 before:h-0.5 before:bg-saffron before:rounded; }
+  .section-title { @apply font-display text-[clamp(1.8rem,3.5vw,2.6rem)] font-bold text-navy leading-tight mb-3.5; }
+  .section-desc { @apply text-base text-navy/60 max-w-[560px] leading-7; }
+  .state-banner { @apply flex gap-3 items-start bg-amber-50 border border-amber-200 border-l-4 border-l-saffron rounded-lg p-3.5 text-sm text-amber-900 leading-relaxed; }
+  .skeleton { @apply bg-gradient-to-r from-cream-alt via-cream to-cream-alt bg-[length:400px_100%] animate-shimmer rounded; }
+}

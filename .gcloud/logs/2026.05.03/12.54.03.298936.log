@@ -1,0 +1,108 @@
+2026-05-03 12:54:03,301 DEBUG    root            Loaded Command Group: ['gcloud', 'auth']
+2026-05-03 12:54:03,349 DEBUG    root            Loaded Command Group: ['gcloud', 'auth', 'login']
+2026-05-03 12:54:03,352 DEBUG    root            Running [gcloud.auth.login] with arguments: [--no-launch-browser: "False"]
+2026-05-03 12:54:03,352 DEBUG    root            On GCE from disk cache: False
+2026-05-03 12:54:03,648 DEBUG    root            On GCE from memory cache: False
+2026-05-03 12:54:03,663 DEBUG    requests_oauthlib.oauth2_session Generated new state Atx50Ay54xh8IPqGCyrCLJLzWLvVel.
+2026-05-03 12:54:03,665 INFO     ___FILE_ONLY___ Go to the following link in your browser, and complete the sign-in prompts:
+
+    https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=32555940559.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fsdk.cloud.google.com%2Fauthcode.html&scope=openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloud-platform+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fappengine.admin+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fsqlservice.login+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcompute+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Faccounts.reauth&state=Atx50Ay54xh8IPqGCyrCLJLzWLvVel&prompt=consent&token_usage=remote&access_type=offline&code_challenge=OCPdQXRlnasjzXU50jC-M7NuRUZCkRAWmY86iPdB8Gw&code_challenge_method=S256
+
+
+2026-05-03 12:54:03,665 DEBUG    root            EOF when reading a line
+Traceback (most recent call last):
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\calliope\cli.py", line 957, in Execute
+    resources = calliope_command.Run(cli=self, args=args)
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\calliope\backend.py", line 968, in Run
+    resources = command_instance.Run(args)
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\surface\auth\login.py", line 331, in Run
+    creds = auth_util.DoInstalledAppBrowserFlowGoogleAuth(
+        scopes,
+        auth_proxy_redirect_uri='https://sdk.cloud.google.com/authcode.html',
+        **flow_params)
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\api_lib\auth\util.py", line 351, in DoInstalledAppBrowserFlowGoogleAuth
+    user_creds = RemoteLoginWithAuthProxyFlowRunner(
+        scopes, client_config, auth_proxy_redirect_uri
+    ).Run(**query_params)
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\api_lib\auth\util.py", line 142, in Run
+    return self._flow.Run(**kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\core\credentials\flow.py", line 259, in Run
+    return self._Run(**kwargs)
+           ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\core\credentials\flow.py", line 807, in _Run
+    code = PromptForAuthCode(
+        authorization_prompt_message, auth_url, self.client_config
+    )
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\core\credentials\flow.py", line 94, in PromptForAuthCode
+    return input(
+           ~~~~~^
+        'Once finished, enter the verification code provided in your browser: '
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).strip()
+    ^
+EOFError: EOF when reading a line
+2026-05-03 12:54:03,795 ERROR    ___FILE_ONLY___ BEGIN CRASH STACKTRACE
+Traceback (most recent call last):
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\command_lib\crash_handling.py", line 216, in Wrapper
+    target_function(*args, **kwargs)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\gcloud_main.py", line 207, in main
+    gcloud_cli.Execute()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\calliope\cli.py", line 986, in Execute
+    self._HandleAllErrors(exc, command_path_string, specified_arg_names)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\calliope\cli.py", line 1030, in _HandleAllErrors
+    exceptions.HandleError(exc, command_path_string, self.__known_error_handler)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\calliope\exceptions.py", line 588, in HandleError
+    core_exceptions.reraise(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\core\exceptions.py", line 146, in reraise
+    six.reraise(type(exc_value), exc_value, tb)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\third_party\six\__init__.py", line 719, in reraise
+    raise value
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\calliope\cli.py", line 957, in Execute
+    resources = calliope_command.Run(cli=self, args=args)
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\calliope\backend.py", line 968, in Run
+    resources = command_instance.Run(args)
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\surface\auth\login.py", line 331, in Run
+    creds = auth_util.DoInstalledAppBrowserFlowGoogleAuth(
+        scopes,
+        auth_proxy_redirect_uri='https://sdk.cloud.google.com/authcode.html',
+        **flow_params)
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\api_lib\auth\util.py", line 351, in DoInstalledAppBrowserFlowGoogleAuth
+    user_creds = RemoteLoginWithAuthProxyFlowRunner(
+        scopes, client_config, auth_proxy_redirect_uri
+    ).Run(**query_params)
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\api_lib\auth\util.py", line 142, in Run
+    return self._flow.Run(**kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\core\credentials\flow.py", line 259, in Run
+    return self._Run(**kwargs)
+           ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\core\credentials\flow.py", line 807, in _Run
+    code = PromptForAuthCode(
+        authorization_prompt_message, auth_url, self.client_config
+    )
+  File "C:\Users\harid\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\..\lib\googlecloudsdk\core\credentials\flow.py", line 94, in PromptForAuthCode
+    return input(
+           ~~~~~^
+        'Once finished, enter the verification code provided in your browser: '
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).strip()
+    ^
+EOFError: EOF when reading a line
+2026-05-03 12:54:03,882 ERROR    root            gcloud crashed (EOFError): EOF when reading a line
+2026-05-03 12:54:03,882 INFO     ___FILE_ONLY___ 
+If you would like to report this issue, please run the following command:
+
+2026-05-03 12:54:03,882 INFO     ___FILE_ONLY___   gcloud feedback
+
+2026-05-03 12:54:03,883 INFO     ___FILE_ONLY___ 
+To check gcloud for common problems, please run the following command:
+
+2026-05-03 12:54:03,883 INFO     ___FILE_ONLY___   gcloud info --run-diagnostics
+
