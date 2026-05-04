@@ -1,6 +1,7 @@
 import { callLLM } from "../services/llmService.js";
 import { SYSTEM_PROMPT } from "../utils/promptBuilder.js";
 import ChatLog from "../models/ChatLog.js";
+import KnowledgeSource from "../models/KnowledgeSource.js";
 
 const REFUSED_PATTERNS = [
   /write.*speech.*for (party|candidate|election campaign)/i,
@@ -13,6 +14,47 @@ const REFUSED_PATTERNS = [
 
 function isRefusedRequest(question) {
   return REFUSED_PATTERNS.some((p) => p.test(question));
+}
+
+/**
+ * Step 1 — RAG: query MongoDB knowledge base for relevant chunks.
+ * Uses MongoDB full-text search on title, content, and tags.
+ */
+async function retrieveContext(question) {
+  try {
+    const chunks = await KnowledgeSource.find(
+      { $text: { $search: question } },
+      { score: { $meta: "textScore" } }
+    )
+      .sort({ score: { $meta: "textScore" } })
+      .limit(3)
+      .lean();
+
+    return chunks;
+  } catch (err) {
+    console.warn("RAG retrieval failed (MongoDB may be empty — run npm run seed):", err.message);
+    return [];
+  }
+}
+
+/**
+ * Step 2 — Format retrieved chunks into a structured context block
+ * that Gemini can read, cite from, and prioritise over its own training.
+ */
+function buildContextString(chunks) {
+  if (!chunks || chunks.length === 0) return "";
+
+  return chunks
+    .map(
+      (c, i) =>
+        `[SOURCE ${i + 1}]\n` +
+        `Title: ${c.title}\n` +
+        `Provider: ${c.sourceName || "Election Commission of India"}\n` +
+        `URL: ${c.sourceUrl || "https://eci.gov.in"}\n` +
+        `Category: ${c.category}\n\n` +
+        `${c.content.trim()}`
+    )
+    .join("\n\n---\n\n");
 }
 
 export const handleChat = async (req, res) => {
@@ -35,9 +77,26 @@ export const handleChat = async (req, res) => {
   }
 
   try {
+    // ── Step 1: Retrieve relevant knowledge from MongoDB (RAG) ──────────────
+    const ragChunks = await retrieveContext(trimmedQuestion);
+    const contextString = buildContextString(ragChunks);
+    const hadRagContext = ragChunks.length > 0;
+
+    if (hadRagContext) {
+      console.log(
+        `RAG: ${ragChunks.length} chunk(s) found for: "${trimmedQuestion.slice(0, 60)}..."`
+      );
+      ragChunks.forEach((c, i) => console.log(`  [${i + 1}] ${c.title}`));
+    } else {
+      console.log(`RAG: No chunks found — falling back to Gemini live web search`);
+    }
+
+    // ── Step 2: Call Gemini LLM with context injected ──────────────────────
+    // If RAG found chunks, they are passed as context.
+    // Gemini's googleSearch tool also stays active as a live-web fallback.
     let llmResult;
     try {
-      llmResult = await callLLM(SYSTEM_PROMPT, trimmedQuestion);
+      llmResult = await callLLM(SYSTEM_PROMPT, trimmedQuestion, contextString);
     } catch (llmError) {
       console.error("LLM error:", llmError.message);
       if (llmError.response?.data) {
@@ -58,10 +117,27 @@ export const handleChat = async (req, res) => {
     }
 
     const answer = llmResult?.answer || "";
-    const sources = llmResult?.sources || [];
-    const hadContext = !!llmResult?.hadContext;
     const responseTime = Date.now() - startTime;
 
+    // ── Step 3: Merge sources — RAG chunks first, then any live web results ─
+    // RAG sources are official ECI links from the knowledge base.
+    // Live web sources come from Gemini's googleSearch grounding metadata.
+    const ragSources = ragChunks.map((c) => ({
+      title: c.title,
+      url: c.sourceUrl,
+      sourceName: c.sourceName || "Election Commission of India",
+      category: c.category,
+    }));
+
+    // Deduplicate: only add live web sources that aren't already in RAG sources
+    const liveSources = (llmResult?.sources || []).filter(
+      (s) => !ragSources.some((r) => r.url === s.url)
+    );
+
+    const sources = [...ragSources, ...liveSources];
+    const hadContext = hadRagContext || sources.length > 0;
+
+    // ── Step 4: Log to MongoDB ──────────────────────────────────────────────
     try {
       await ChatLog.create({
         userQuestion: trimmedQuestion,

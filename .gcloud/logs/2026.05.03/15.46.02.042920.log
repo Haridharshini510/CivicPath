@@ -1,0 +1,169 @@
+2026-05-03 15:46:02,045 DEBUG    root            Loaded Command Group: ['gcloud', 'run']
+2026-05-03 15:46:02,383 DEBUG    root            Loaded Command Group: ['gcloud', 'run', 'services']
+2026-05-03 15:46:02,408 DEBUG    root            Loaded Command Group: ['gcloud', 'run', 'services', 'logs']
+2026-05-03 15:46:02,454 DEBUG    root            Loaded Command Group: ['gcloud', 'run', 'services', 'logs', 'read']
+2026-05-03 15:46:02,457 DEBUG    root            Running [gcloud.run.services.logs.read] with arguments: [--limit: "100", --region: "us-central1", SERVICE: "civicpath-api"]
+2026-05-03 15:46:02,552 DEBUG    root            On GCE from disk cache: False
+2026-05-03 15:46:02,558 DEBUG    root            On GCE from memory cache: False
+2026-05-03 15:46:02,620 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): logging.googleapis.com:443
+2026-05-03 15:46:05,417 DEBUG    urllib3.connectionpool https://logging.googleapis.com:443 "POST /v2/entries:list?alt=json HTTP/1.1" 200 None
+2026-05-03 15:46:05,505 INFO     ___FILE_ONLY___ 2026-05-03 08:40:54     at endReadableNT (node:internal/streams/readable:1729:12)
+
+2026-05-03 15:46:05,505 INFO     ___FILE_ONLY___ 2026-05-03 08:40:54     at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+
+2026-05-03 15:46:05,506 INFO     ___FILE_ONLY___ 2026-05-03 08:40:54   expose: true,
+
+2026-05-03 15:46:05,506 INFO     ___FILE_ONLY___ 2026-05-03 08:40:54   statusCode: 400,
+
+2026-05-03 15:46:05,506 INFO     ___FILE_ONLY___ 2026-05-03 08:40:54   status: 400,
+
+2026-05-03 15:46:05,507 INFO     ___FILE_ONLY___ 2026-05-03 08:40:54   body: '{\\',
+
+2026-05-03 15:46:05,507 INFO     ___FILE_ONLY___ 2026-05-03 08:40:54   type: 'entity.parse.failed'
+
+2026-05-03 15:46:05,508 INFO     ___FILE_ONLY___ 2026-05-03 08:40:54 }
+
+2026-05-03 15:46:05,508 INFO     ___FILE_ONLY___ 2026-05-03 08:42:22 POST 200 https://civicpath-api-1045010054444.us-central1.run.app/api/chat
+
+2026-05-03 15:46:05,508 INFO     ___FILE_ONLY___ 2026-05-03 09:00:44 GET 200 https://civicpath-api-1045010054444.us-central1.run.app/api/health
+
+2026-05-03 15:46:05,508 INFO     ___FILE_ONLY___ 2026-05-03 09:00:45 GET 200 https://civicpath-api-1045010054444.us-central1.run.app/api/health
+
+2026-05-03 15:46:05,509 INFO     ___FILE_ONLY___ 2026-05-03 09:00:45 > server@1.0.0 start
+
+2026-05-03 15:46:05,509 INFO     ___FILE_ONLY___ 2026-05-03 09:00:45 > node index.js
+
+2026-05-03 15:46:05,510 INFO     ___FILE_ONLY___ 2026-05-03 09:00:47 VoteGuide API running on http://localhost:8080
+
+2026-05-03 15:46:05,510 INFO     ___FILE_ONLY___ 2026-05-03 09:00:47    Model: gemini-2.5-flash
+
+2026-05-03 15:46:05,511 INFO     ___FILE_ONLY___ 2026-05-03 09:00:47    Seed DB: npm run seed
+
+2026-05-03 15:46:05,511 INFO     ___FILE_ONLY___ 2026-05-03 09:00:54 ❌ MongoDB connection failed: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+
+2026-05-03 15:46:05,511 INFO     ___FILE_ONLY___ 2026-05-03 09:00:54    Make sure MongoDB is running: mongod --dbpath /data/db
+
+2026-05-03 15:46:05,512 INFO     ___FILE_ONLY___ 2026-05-03 09:00:59 npm notice
+
+2026-05-03 15:46:05,512 INFO     ___FILE_ONLY___ 2026-05-03 09:00:59 npm notice New minor version of npm available! 11.12.1 -> 11.13.0
+
+2026-05-03 15:46:05,512 INFO     ___FILE_ONLY___ 2026-05-03 09:00:59 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.13.0
+
+2026-05-03 15:46:05,513 INFO     ___FILE_ONLY___ 2026-05-03 09:00:59 npm notice To update run: npm install -g npm@11.13.0
+
+2026-05-03 15:46:05,513 INFO     ___FILE_ONLY___ 2026-05-03 09:00:59 npm notice
+
+2026-05-03 15:46:05,513 INFO     ___FILE_ONLY___ 2026-05-03 09:02:44 > server@1.0.0 start
+
+2026-05-03 15:46:05,514 INFO     ___FILE_ONLY___ 2026-05-03 09:02:44 > node index.js
+
+2026-05-03 15:46:05,514 INFO     ___FILE_ONLY___ 2026-05-03 09:02:45 VoteGuide API running on http://localhost:8080
+
+2026-05-03 15:46:05,514 INFO     ___FILE_ONLY___ 2026-05-03 09:02:45    Model: gemini-2.5-flash
+
+2026-05-03 15:46:05,515 INFO     ___FILE_ONLY___ 2026-05-03 09:02:45    Seed DB: npm run seed
+
+2026-05-03 15:46:05,515 INFO     ___FILE_ONLY___ 2026-05-03 09:02:52 ❌ MongoDB connection failed: Server selection timed out after 5000 ms
+
+2026-05-03 15:46:05,515 INFO     ___FILE_ONLY___ 2026-05-03 09:02:52    Make sure MongoDB is running: mongod --dbpath /data/db
+
+2026-05-03 15:46:05,516 INFO     ___FILE_ONLY___ 2026-05-03 09:02:56 npm notice
+
+2026-05-03 15:46:05,516 INFO     ___FILE_ONLY___ 2026-05-03 09:02:56 npm notice New minor version of npm available! 11.12.1 -> 11.13.0
+
+2026-05-03 15:46:05,517 INFO     ___FILE_ONLY___ 2026-05-03 09:02:56 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.13.0
+
+2026-05-03 15:46:05,517 INFO     ___FILE_ONLY___ 2026-05-03 09:02:56 npm notice To update run: npm install -g npm@11.13.0
+
+2026-05-03 15:46:05,518 INFO     ___FILE_ONLY___ 2026-05-03 09:02:56 npm notice
+
+2026-05-03 15:46:05,518 INFO     ___FILE_ONLY___ 2026-05-03 09:03:07 > server@1.0.0 start
+
+2026-05-03 15:46:05,518 INFO     ___FILE_ONLY___ 2026-05-03 09:03:07 > node index.js
+
+2026-05-03 15:46:05,519 INFO     ___FILE_ONLY___ 2026-05-03 09:03:08 VoteGuide API running on http://localhost:8080
+
+2026-05-03 15:46:05,519 INFO     ___FILE_ONLY___ 2026-05-03 09:03:08    Model: gemini-2.5-flash
+
+2026-05-03 15:46:05,519 INFO     ___FILE_ONLY___ 2026-05-03 09:03:08    Seed DB: npm run seed
+
+2026-05-03 15:46:05,519 INFO     ___FILE_ONLY___ 2026-05-03 09:03:15 ❌ MongoDB connection failed: Server selection timed out after 5000 ms
+
+2026-05-03 15:46:05,520 INFO     ___FILE_ONLY___ 2026-05-03 09:03:15    Make sure MongoDB is running: mongod --dbpath /data/db
+
+2026-05-03 15:46:05,520 INFO     ___FILE_ONLY___ 2026-05-03 09:03:19 npm notice
+
+2026-05-03 15:46:05,520 INFO     ___FILE_ONLY___ 2026-05-03 09:03:19 npm notice New minor version of npm available! 11.12.1 -> 11.13.0
+
+2026-05-03 15:46:05,520 INFO     ___FILE_ONLY___ 2026-05-03 09:03:19 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.13.0
+
+2026-05-03 15:46:05,520 INFO     ___FILE_ONLY___ 2026-05-03 09:03:19 npm notice To update run: npm install -g npm@11.13.0
+
+2026-05-03 15:46:05,521 INFO     ___FILE_ONLY___ 2026-05-03 09:03:19 npm notice
+
+2026-05-03 15:46:05,521 INFO     ___FILE_ONLY___ 2026-05-03 09:03:30 > server@1.0.0 start
+
+2026-05-03 15:46:05,521 INFO     ___FILE_ONLY___ 2026-05-03 09:03:30 > node index.js
+
+2026-05-03 15:46:05,521 INFO     ___FILE_ONLY___ 2026-05-03 09:03:30 VoteGuide API running on http://localhost:8080
+
+2026-05-03 15:46:05,521 INFO     ___FILE_ONLY___ 2026-05-03 09:03:30    Model: gemini-2.5-flash
+
+2026-05-03 15:46:05,522 INFO     ___FILE_ONLY___ 2026-05-03 09:03:30    Seed DB: npm run seed
+
+2026-05-03 15:46:05,522 INFO     ___FILE_ONLY___ 2026-05-03 09:03:39 ❌ MongoDB connection failed: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+
+2026-05-03 15:46:05,522 INFO     ___FILE_ONLY___ 2026-05-03 09:03:39    Make sure MongoDB is running: mongod --dbpath /data/db
+
+2026-05-03 15:46:05,523 INFO     ___FILE_ONLY___ 2026-05-03 09:03:44 npm notice
+
+2026-05-03 15:46:05,523 INFO     ___FILE_ONLY___ 2026-05-03 09:03:44 npm notice New minor version of npm available! 11.12.1 -> 11.13.0
+
+2026-05-03 15:46:05,523 INFO     ___FILE_ONLY___ 2026-05-03 09:03:44 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.13.0
+
+2026-05-03 15:46:05,523 INFO     ___FILE_ONLY___ 2026-05-03 09:03:44 npm notice To update run: npm install -g npm@11.13.0
+
+2026-05-03 15:46:05,523 INFO     ___FILE_ONLY___ 2026-05-03 09:03:44 npm notice
+
+2026-05-03 15:46:05,524 INFO     ___FILE_ONLY___ 2026-05-03 09:46:18 > server@1.0.0 start
+
+2026-05-03 15:46:05,524 INFO     ___FILE_ONLY___ 2026-05-03 09:46:18 > node index.js
+
+2026-05-03 15:46:05,524 INFO     ___FILE_ONLY___ 2026-05-03 09:46:19 VoteGuide API running on http://localhost:8080
+
+2026-05-03 15:46:05,524 INFO     ___FILE_ONLY___ 2026-05-03 09:46:19    Model: gemini-2.5-flash
+
+2026-05-03 15:46:05,525 INFO     ___FILE_ONLY___ 2026-05-03 09:46:19    Seed DB: npm run seed
+
+2026-05-03 15:46:05,525 INFO     ___FILE_ONLY___ 2026-05-03 09:46:30 ❌ MongoDB connection failed: Server selection timed out after 5000 ms
+
+2026-05-03 15:46:05,525 INFO     ___FILE_ONLY___ 2026-05-03 09:46:30    Make sure MongoDB is running: mongod --dbpath /data/db
+
+2026-05-03 15:46:05,525 INFO     ___FILE_ONLY___ 2026-05-03 09:46:34 npm notice
+
+2026-05-03 15:46:05,526 INFO     ___FILE_ONLY___ 2026-05-03 09:46:34 npm notice New minor version of npm available! 11.12.1 -> 11.13.0
+
+2026-05-03 15:46:05,526 INFO     ___FILE_ONLY___ 2026-05-03 09:46:34 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.13.0
+
+2026-05-03 15:46:05,526 INFO     ___FILE_ONLY___ 2026-05-03 09:46:34 npm notice To update run: npm install -g npm@11.13.0
+
+2026-05-03 15:46:05,526 INFO     ___FILE_ONLY___ 2026-05-03 09:46:34 npm notice
+
+2026-05-03 15:46:05,526 INFO     ___FILE_ONLY___ 2026-05-03 10:10:04 OPTIONS 204 https://civicpath-api-1045010054444.us-central1.run.app/api/chat
+
+2026-05-03 15:46:05,527 INFO     ___FILE_ONLY___ 2026-05-03 10:10:06 > server@1.0.0 start
+
+2026-05-03 15:46:05,527 INFO     ___FILE_ONLY___ 2026-05-03 10:10:06 > node index.js
+
+2026-05-03 15:46:05,527 INFO     ___FILE_ONLY___ 2026-05-03 10:10:07 VoteGuide API running on http://localhost:8080
+
+2026-05-03 15:46:05,527 INFO     ___FILE_ONLY___ 2026-05-03 10:10:07    Model: gemini-2.5-flash
+
+2026-05-03 15:46:05,528 INFO     ___FILE_ONLY___ 2026-05-03 10:10:07    Seed DB: npm run seed
+
+2026-05-03 15:46:05,528 INFO     ___FILE_ONLY___ 2026-05-03 10:10:08 POST 200 https://civicpath-api-1045010054444.us-central1.run.app/api/chat
+
+2026-05-03 15:46:05,529 INFO     ___FILE_ONLY___ 2026-05-03 10:10:09 ✅ MongoDB connected: ac-gnx1abq-shard-00-00.p2itzzw.mongodb.net
+
+2026-05-03 15:46:05,529 DEBUG    root            Chosen display Format:default
+2026-05-03 15:46:05,530 INFO     root            Display format: "default"

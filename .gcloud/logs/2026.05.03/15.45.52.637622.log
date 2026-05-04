@@ -1,0 +1,78 @@
+2026-05-03 15:45:52,640 DEBUG    root            Loaded Command Group: ['gcloud', 'run']
+2026-05-03 15:45:53,031 DEBUG    root            Loaded Command Group: ['gcloud', 'run', 'services']
+2026-05-03 15:45:53,207 DEBUG    root            Loaded Command Group: ['gcloud', 'run', 'services', 'describe']
+2026-05-03 15:45:53,214 DEBUG    root            Running [gcloud.run.services.describe] with arguments: [--region: "us-central1", SERVICE: "civicpath-api"]
+2026-05-03 15:45:53,397 DEBUG    root            Failed to check metadata server: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 15:45:53,409 DEBUG    root            On GCE from server: False
+2026-05-03 15:45:53,505 DEBUG    root            On GCE from memory cache: False
+2026-05-03 15:45:53,530 DEBUG    root            On GCE from memory cache: False
+2026-05-03 15:45:53,540 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): us-central1-run.googleapis.com:443
+2026-05-03 15:45:55,280 DEBUG    urllib3.connectionpool https://us-central1-run.googleapis.com:443 "GET /apis/serving.knative.dev/v1/namespaces/civic-path-495108/services/civicpath-api?alt=json HTTP/1.1" 200 None
+2026-05-03 15:45:55,286 DEBUG    root            Chosen display Format:service
+2026-05-03 15:45:55,286 INFO     root            Display format: "service"
+2026-05-03 15:45:55,349 INFO     ___FILE_ONLY___ [1m[32m+[39;0m[1m Service civicpath-api in region us-central1[m
+
+2026-05-03 15:45:55,349 INFO     ___FILE_ONLY___  
+
+2026-05-03 15:45:55,353 INFO     ___FILE_ONLY___ URL:     https://civicpath-api-1045010054444.us-central1.run.app
+
+2026-05-03 15:45:55,358 INFO     ___FILE_ONLY___ Ingress: all
+
+2026-05-03 15:45:55,360 INFO     ___FILE_ONLY___ Traffic:
+
+2026-05-03 15:45:55,366 INFO     ___FILE_ONLY___   100% [1mLATEST (currently civicpath-api-00005-gqk)[m
+
+2026-05-03 15:45:55,367 INFO     ___FILE_ONLY___  
+
+2026-05-03 15:45:55,374 INFO     ___FILE_ONLY___ Scaling: Auto (Min: 0, Max: 3)
+
+2026-05-03 15:45:55,375 INFO     ___FILE_ONLY___  
+
+2026-05-03 15:45:55,378 INFO     ___FILE_ONLY___ Last updated on 2026-05-03T09:46:21.214905Z by haridharshinijayaraj@gmail.com:
+
+2026-05-03 15:45:55,379 INFO     ___FILE_ONLY___   [1mRevision civicpath-api-00005-gqk[m
+
+2026-05-03 15:45:55,382 INFO     ___FILE_ONLY___   Container None
+
+2026-05-03 15:45:55,389 INFO     ___FILE_ONLY___     Image:           us-central1-docker.pkg.dev/civic-path-495108/cloud-run-source-deploy/civicpath-api@sha256:f75efbbf2fb5c7f897111c0505869d50a6200a38fbc38096aaa8aa104eb6290e
+
+2026-05-03 15:45:55,393 INFO     ___FILE_ONLY___     Port:            8080
+
+2026-05-03 15:45:55,398 INFO     ___FILE_ONLY___     Memory:          512Mi
+
+2026-05-03 15:45:55,403 INFO     ___FILE_ONLY___     CPU:             1000m
+
+2026-05-03 15:45:55,408 INFO     ___FILE_ONLY___     Env vars:
+
+2026-05-03 15:45:55,415 INFO     ___FILE_ONLY___       GEMINI_MODEL   gemini-2.5-flash
+
+2026-05-03 15:45:55,422 INFO     ___FILE_ONLY___       GOOGLE_CLOUD_LOCATION us-central1
+
+2026-05-03 15:45:55,426 INFO     ___FILE_ONLY___       GOOGLE_CLOUD_PROJECT civic-path-495108
+
+2026-05-03 15:45:55,430 INFO     ___FILE_ONLY___       MONGO_URI      mongodb+srv://haridharshinijayaraj_db_user:OXbenJ51RZHxk45u@cluster0.p2itzzw.mongodb.net/?appName=Cluster0
+
+2026-05-03 15:45:55,432 INFO     ___FILE_ONLY___     Startup Probe:
+
+2026-05-03 15:45:55,433 INFO     ___FILE_ONLY___       TCP every 240s
+
+2026-05-03 15:45:55,438 INFO     ___FILE_ONLY___       Port:          8080
+
+2026-05-03 15:45:55,443 INFO     ___FILE_ONLY___       Initial delay: 0s
+
+2026-05-03 15:45:55,446 INFO     ___FILE_ONLY___       Timeout:       240s
+
+2026-05-03 15:45:55,449 INFO     ___FILE_ONLY___       Failure threshold: 1
+
+2026-05-03 15:45:55,457 INFO     ___FILE_ONLY___       Type:          Default
+
+2026-05-03 15:45:55,461 INFO     ___FILE_ONLY___   Service account:   civicpath-run-sa@civic-path-495108.iam.gserviceaccount.com
+
+2026-05-03 15:45:55,464 INFO     ___FILE_ONLY___   Concurrency:       80
+
+2026-05-03 15:45:55,466 INFO     ___FILE_ONLY___   Scaling:
+
+2026-05-03 15:45:55,472 INFO     ___FILE_ONLY___     Max instances:   3
+
+2026-05-03 15:45:55,476 INFO     ___FILE_ONLY___   Timeout:           300s
+

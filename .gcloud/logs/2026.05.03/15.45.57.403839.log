@@ -1,0 +1,80 @@
+2026-05-03 15:45:57,406 DEBUG    root            Loaded Command Group: ['gcloud', 'run']
+2026-05-03 15:45:57,762 DEBUG    root            Loaded Command Group: ['gcloud', 'run', 'revisions']
+2026-05-03 15:45:57,899 DEBUG    root            Loaded Command Group: ['gcloud', 'run', 'revisions', 'list']
+2026-05-03 15:45:57,907 DEBUG    root            Running [gcloud.run.revisions.list] with arguments: [--region: "us-central1", --service: "civicpath-api"]
+2026-05-03 15:45:57,908 DEBUG    root            Chosen display Format:table(ready_symbol.color(red="[xX]",green="[✓✔]",yellow="[-!…]"):label="",name:label=REVISION,active.yesno(yes="yes", no=""),service_name:label=SERVICE:sort=1,creation_timestamp.date("%Y-%m-%d %H:%M:%S %Z"):label=DEPLOYED:sort=2:reverse,author:label="DEPLOYED BY"):(metadata.labels.'run.googleapis.com/satisfiesPzs':alias='satisfiesPzs')
+2026-05-03 15:45:57,921 INFO     root            Display format: "table(ready_symbol.color(red="[xX]",green="[✓✔]",yellow="[-!…]"):label="",name:label=REVISION,active.yesno(yes="yes", no=""),service_name:label=SERVICE:sort=1,creation_timestamp.date("%Y-%m-%d %H:%M:%S %Z"):label=DEPLOYED:sort=2:reverse,author:label="DEPLOYED BY"):(metadata.labels.'run.googleapis.com/satisfiesPzs':alias='satisfiesPzs')"
+2026-05-03 15:45:57,925 DEBUG    root            On GCE from disk cache: False
+2026-05-03 15:45:58,000 DEBUG    root            On GCE from memory cache: False
+2026-05-03 15:45:58,028 DEBUG    root            On GCE from memory cache: False
+2026-05-03 15:45:58,038 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): us-central1-run.googleapis.com:443
+2026-05-03 15:45:59,788 DEBUG    urllib3.connectionpool https://us-central1-run.googleapis.com:443 "GET /apis/serving.knative.dev/v1/namespaces/civic-path-495108/revisions?alt=json&labelSelector=serving.knative.dev%2Fservice+%3D+civicpath-api HTTP/1.1" 200 None
+2026-05-03 15:45:59,889 INFO     ___FILE_ONLY___    
+2026-05-03 15:45:59,889 INFO     ___FILE_ONLY___ REVISION
+2026-05-03 15:45:59,890 INFO     ___FILE_ONLY___                  
+2026-05-03 15:45:59,890 INFO     ___FILE_ONLY___ ACTIVE
+2026-05-03 15:45:59,890 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,890 INFO     ___FILE_ONLY___ SERVICE
+2026-05-03 15:45:59,890 INFO     ___FILE_ONLY___         
+2026-05-03 15:45:59,890 INFO     ___FILE_ONLY___ DEPLOYED
+2026-05-03 15:45:59,890 INFO     ___FILE_ONLY___                  
+2026-05-03 15:45:59,890 INFO     ___FILE_ONLY___ DEPLOYED BY
+2026-05-03 15:45:59,890 INFO     ___FILE_ONLY___ 
+
+2026-05-03 15:45:59,890 INFO     ___FILE_ONLY___ +
+2026-05-03 15:45:59,890 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,890 INFO     ___FILE_ONLY___ civicpath-api-00005-gqk
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___ yes
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___      
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___ civicpath-api
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___ 2026-05-03 09:46:12 UTC
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___ haridharshinijayaraj@gmail.com
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___ 
+
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___ +
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___ civicpath-api-00004-rn4
+2026-05-03 15:45:59,891 INFO     ___FILE_ONLY___           
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___ civicpath-api
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___ 2026-05-03 08:15:59 UTC
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___ haridharshinijayaraj@gmail.com
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___ 
+
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___ +
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___ civicpath-api-00003-5lm
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___           
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___ civicpath-api
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___ 2026-05-03 08:08:43 UTC
+2026-05-03 15:45:59,892 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___ haridharshinijayaraj@gmail.com
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___ 
+
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___ +
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___ civicpath-api-00002-lx2
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___           
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___ civicpath-api
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___ 2026-05-03 08:02:57 UTC
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___ haridharshinijayaraj@gmail.com
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___ 
+
+2026-05-03 15:45:59,893 INFO     ___FILE_ONLY___ +
+2026-05-03 15:45:59,894 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,894 INFO     ___FILE_ONLY___ civicpath-api-00001-njk
+2026-05-03 15:45:59,894 INFO     ___FILE_ONLY___           
+2026-05-03 15:45:59,894 INFO     ___FILE_ONLY___ civicpath-api
+2026-05-03 15:45:59,894 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,894 INFO     ___FILE_ONLY___ 2026-05-03 07:52:21 UTC
+2026-05-03 15:45:59,894 INFO     ___FILE_ONLY___   
+2026-05-03 15:45:59,894 INFO     ___FILE_ONLY___ haridharshinijayaraj@gmail.com
+2026-05-03 15:45:59,894 INFO     ___FILE_ONLY___ 
+

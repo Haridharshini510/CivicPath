@@ -7,9 +7,8 @@ const connectDB = async () => {
     });
     console.log(`✅ MongoDB connected: ${conn.connection.host}`);
   } catch (err) {
-    console.error(`❌ MongoDB connection failed: ${err.message}`);
-    console.error("   Make sure MongoDB is running: mongod --dbpath /data/db");
-    process.exit(1);
+    console.error(`⚠️  MongoDB connection failed: ${err.message}`);
+    console.error("   Chat logging disabled — AI responses will still work.");
   }
 };
 

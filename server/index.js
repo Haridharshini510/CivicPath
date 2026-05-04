@@ -8,7 +8,7 @@ import resourceRoutes from "./routes/resourceRoutes.js";
 dotenv.config();
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 8080;
 
 // Connect to MongoDB
 connectDB();
@@ -16,7 +16,13 @@ connectDB();
 // Middleware
 app.use(
   cors({
-    origin: ["http://localhost:5173", "http://localhost:3000","https://civicpath-yrou.onrender.com"],
+    origin: [
+      "http://localhost:5173",
+      "http://localhost:3000",
+      "https://civicpath-yrou.onrender.com",
+      // Cloud Run frontend (update URL after first deploy if it changes)
+      /\.run\.app$/,
+    ],
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
     allowedHeaders: ["Content-Type", "x-admin-secret"],
   })
