@@ -19,9 +19,7 @@ app.use(
     origin: [
       "http://localhost:5173",
       "http://localhost:3000",
-      "https://civicpath-yrou.onrender.com",
-      // Cloud Run frontend (update URL after first deploy if it changes)
-      /\.run\.app$/,
+      "https://civicpathclient.onrender.com",
     ],
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
     allowedHeaders: ["Content-Type", "x-admin-secret"],
