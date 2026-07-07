@@ -39,7 +39,7 @@ async function retrieveContext(question) {
 
 /**
  * Step 2 — Format retrieved chunks into a structured context block
- * that Gemini can read, cite from, and prioritise over its own training.
+ * that the LLM can read, cite from, and prioritise over its own training.
  */
 function buildContextString(chunks) {
   if (!chunks || chunks.length === 0) return "";
@@ -88,12 +88,12 @@ export const handleChat = async (req, res) => {
       );
       ragChunks.forEach((c, i) => console.log(`  [${i + 1}] ${c.title}`));
     } else {
-      console.log(`RAG: No chunks found — falling back to Gemini live web search`);
+      console.log(`RAG: No chunks found — falling back to the LLM's own training knowledge`);
     }
 
-    // ── Step 2: Call Gemini LLM with context injected ──────────────────────
-    // If RAG found chunks, they are passed as context.
-    // Gemini's googleSearch tool also stays active as a live-web fallback.
+    // ── Step 2: Call the LLM with context injected ──────────────────────────
+    // If RAG found chunks, they are passed as context; otherwise the model
+    // answers from its own training knowledge.
     let llmResult;
     try {
       llmResult = await callLLM(SYSTEM_PROMPT, trimmedQuestion, contextString);
@@ -110,7 +110,7 @@ export const handleChat = async (req, res) => {
       }
       if (llmError.response?.status === 401) {
         return res.status(401).json({
-          error: "Invalid Gemini/Google API credentials. Check your server/.env file.",
+          error: "Invalid Hugging Face API credentials. Check your server/.env file.",
         });
       }
       throw llmError;
@@ -119,23 +119,16 @@ export const handleChat = async (req, res) => {
     const answer = llmResult?.answer || "";
     const responseTime = Date.now() - startTime;
 
-    // ── Step 3: Merge sources — RAG chunks first, then any live web results ─
+    // ── Step 3: Sources come from the RAG knowledge base ────────────────────
     // RAG sources are official ECI links from the knowledge base.
-    // Live web sources come from Gemini's googleSearch grounding metadata.
-    const ragSources = ragChunks.map((c) => ({
+    const sources = ragChunks.map((c) => ({
       title: c.title,
       url: c.sourceUrl,
       sourceName: c.sourceName || "Election Commission of India",
       category: c.category,
     }));
 
-    // Deduplicate: only add live web sources that aren't already in RAG sources
-    const liveSources = (llmResult?.sources || []).filter(
-      (s) => !ragSources.some((r) => r.url === s.url)
-    );
-
-    const sources = [...ragSources, ...liveSources];
-    const hadContext = hadRagContext || sources.length > 0;
+    const hadContext = hadRagContext;
 
     // ── Step 4: Log to MongoDB ──────────────────────────────────────────────
     try {

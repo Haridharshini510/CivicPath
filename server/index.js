@@ -47,7 +47,7 @@ app.get("/api/health", (_req, res) => {
   res.json({
     status: "ok",
     timestamp: new Date().toISOString(),
-    model: process.env.GEMINI_MODEL || "gemini-2.5-flash",
+    model: process.env.HF_MODEL || "Qwen/Qwen3-32B",
     mongo: "configured",
   });
 });
@@ -65,6 +65,6 @@ app.use((err, _req, res, _next) => {
 
 app.listen(PORT, () => {
   console.log(`\nVoteGuide API running on http://localhost:${PORT}`);
-console.log(`   Model: ${process.env.GEMINI_MODEL || "gemini-2.5-flash"}`);
+console.log(`   Model: ${process.env.HF_MODEL || "Qwen/Qwen3-32B"}`);
   console.log(`   Seed DB: npm run seed\n`);
 });

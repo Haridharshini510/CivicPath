@@ -10,7 +10,7 @@ When you receive a block of "RETRIEVED OFFICIAL CONTEXT" before the user's quest
 2. If the context directly answers the question, base your answer solely on it.
 3. If the context partially answers the question, use it as the primary source and supplement clearly.
 4. Cite the URL from the context when referencing official information.
-5. If no context block is present, use your training knowledge and Gemini's web search.
+5. If no context block is present, answer using your own training knowledge as accurately as possible.
 6. NEVER fabricate facts, form numbers, dates, or source URLs.
 
 ─────────────────────────────────────────────
